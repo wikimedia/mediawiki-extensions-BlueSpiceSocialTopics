@@ -1,9 +1,51 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-socialtopics-desc": "BlueSpiceSocial کیتے موضوع تے ڳالھ مہاڑ ہستیاں",
+	"bs-socialtopics-pref-skipcreatedialog": "ڳالھ مہاڑ بݨیندے ویلے ڈائیلاگ چھوڑو",
+	"bs-socialtopics-toc-entalkpageautocreate": "سارے ڳالھ مہاڑ صفحے خودکار طور تے بݨاؤ",
+	"bs-socialtopics-autocreated-discussionpage": "ایہ ڳالھ مہاڑ صفحہ خودکار طور تے بݨایا ڳیا ہئی۔",
+	"bs-socialtopics-autocreated-discussionpagefile": "ایہ ڳالھ مہاڑ صفحہ خودکار طور تے بݨایا ڳیا ہئی۔",
+	"bs-socialdiscussion-discussiontype": "ڳالھ مہاڑ",
+	"bs-socialdiscussion-topictype": "ڳالھ مہاڑ موضوع",
+	"bs-socialtopics-entitydiscussion-header-create": "نویں ڳالھ مہاڑ بݨاؤ",
+	"bs-social-entitytopic-header-create": "نواں موضوع شروع کرو...",
+	"bs-socialtopics-var-topictitle": "عنوان",
+	"bs-socialtopics-var-discussiontitleid": "سونپیا ڳیا ڳالھ مہاڑ صفحہ",
+	"bs-socialtopics-entity-fatalstatus-save-notalkpage": "درست ڳالھ مہاڑ صفحہ کائنی",
+	"bs-socialtopics-entity-topic-topictitle-shoutboxmigration": "$1 موضوع شروع کیتا:",
+	"topics": "موضوع",
+	"bs-socialtopics-special-topics-heading": "سارے موضوع",
+	"bs-socialtopics-special-topics-heading-entry": "Topic/$1",
+	"bs-socialtopics-aftercontent-heading": "ڳالھ مہاڑاں",
+	"bs-socialtopics-nodiscussionpage": "حالے کُئی ڳالھ مہاڑ صفحہ کائنی بݨایا ڳیا۔",
+	"bs-socialtopics-nodiscussionpage-create": "نواں ڳالھ مہاڑ صفحہ بݨاؤ",
+	"bs-socialtopics-nodiscussion": "حالے کُئی ڳالھ مہاڑ کائنی بݨائی ڳئی۔",
+	"bs-socialtopics-notopicsadded": "حالے کُئی موضوع کائنی بݨایا ڳیا۔",
+	"bs-socialtopics-dialog-creatediscussionpage-btn-label-save": "محفوظ کرو",
+	"bs-socialtopics-dialog-creatediscussionpage-btn-label-cancel": "منسوخ کرو",
+	"bs-socialtopics-dialog-creatediscussionpage-label-text": "مواد",
+	"bs-socialtopics-toc-entalkpageautocreate-help": "جے ورتن آلا صفحے دے اندر توں پہلا ڳالھ مہاڑ موضوع بݨیندی ہے، متعلقہ ڳالھ مہاڑ صفحہ خودکار طور تے بݨایا ویندے تے اونکوں ہتھ نال بݨاوݨ دا وچلا قدم چھوڑیا ویندے۔",
+	"action-social-topics": "موضوع بݨاؤ تے سودھو",
+	"action-social-topics-comment": "موضوعاں تے تبصرہ کرو",
+	"right-social-topics": "موضوع بݨاوو تے ترمیم کرو",
+	"right-social-topics-comment": "موضوعاں تے تبصرہ کرو",
+	"apihelp-bs-socialtopics-tasks-summary": "ڳالھ مہاڑ صفحہ خودکار بݨاوݨ وانگوں کم ݙیندی ہے",
+	"bs-social-topic-event-create": "{{GENDER:$1|تبصرہ چھوڑیا}} صفحے $2 تے",
 	"bs-social-topic-event-create-desc": "نواں تبصرہ",
-	"bs-social-notification-topic-primary-link-label": "پوسٹ ݙیکھو"
+	"bs-social-topic-event-delete": "{{GENDER:$1|تبصرہ مٹایا}} صفحے $2 تے",
+	"bs-social-topic-event-delete-desc": "تبصرہ مٹایا ڳئے",
+	"bs-social-topic-event-edit": "{{GENDER:$1|تبصرہ سودھیا}} صفحے $2 تے",
+	"bs-social-topic-event-edit-desc": "تبصرہ سودھیا ڳئے",
+	"bs-social-notification-topic-primary-link-label": "پوسٹ ݙیکھو",
+	"bs-social-topic-event-for-user-create": "{{GENDER:$1|تبصرہ چھوڑیا}} $2 تے",
+	"bs-social-topic-event-for-user-create-desc": "تُہاݙے ورتن آلے صفحے تے نواں تبصرہ",
+	"bs-social-topic-event-for-user-delete": "{{GENDER:$1|تبصرہ مٹایا}} $2 تے",
+	"bs-social-topic-event-for-user-delete-desc": "تُہاݙے ورتن آلے صفحے تے تبصرہ مٹایا ڳئے",
+	"bs-social-topic-event-for-user-edit": "{{GENDER:$1|تبصرہ سودھیا}} $2 تے",
+	"bs-social-topic-event-for-user-edit-desc": "تُہاݙے ورتن آلے صفحے تے تبصرہ سودھیا ڳئے"
 }
